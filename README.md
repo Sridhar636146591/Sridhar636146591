@@ -9,37 +9,57 @@
 
 </div>
 
-## 👨‍💻 Overview
+## 👨‍💻 About Me
 
-Computer Science and Engineering student (Data Science) at Presidency University, Bengaluru. I build practical applications with AI, data science, full-stack web technologies and blockchain.
+I'm a Computer Science and Engineering student specializing in **Data Science** at **Presidency University, Bengaluru**. I build end-to-end applications, from the interface to the API and database, with a focus on AI and blockchain security.
 
-
-## 💡 What I Do
-
-* **AI and Data Science:** Machine learning, NLP and generative AI applications.
-* **Full-Stack Development:** Web apps with React, Node.js, Express and Flask.
-* **Blockchain Security:** Detecting suspicious Ethereum transaction patterns.
+- 🔭 **Featured work:** AI-powered student development, MEV attack detection and health tracking
+- 🧠 **Interests:** Generative AI, Machine Learning, Data Science and Web3
+- 🏆 **Highlights:** two first-place wins at university innovation events
 
 ## 🚀 Featured Projects
 
-| Project | Summary | Links |
-|---|---|---|
-| **AI Mentor+** | AI-powered student development platform for interview preparation, resume improvement, skill-gap analysis and career roadmaps. React, Node.js, Express, Prisma. | [Code](https://github.com/Sridhar636146591/AI-Mentor-) · [Demo](https://success-ai-frontend.onrender.com/) |
-| **MEV-SHIELD** | Monitors Ethereum transactions for front-running and sandwich attacks. | [Code](https://github.com/Sridhar636146591/MEV-SHIELD) |
-| **Fake News Detection** | Text classifier using TF-IDF and Multinomial Naive Bayes. Python, Pandas, Scikit-learn. | [Repositories](https://github.com/Sridhar636146591?tab=repositories) |
-| **BioSync** | Health-focused application. | [Code](https://github.com/Sridhar636146591/BioSync-Health-App) |
+### 🎓 AI Mentor+
+An AI-powered platform that helps students prepare for their careers.
+- Interview preparation, resume improvement and aptitude practice
+- Skill-gap analysis, career roadmaps and progress tracking
+- **Stack:** React, Vite, Tailwind CSS, Node.js, Express, Prisma, PostgreSQL/SQLite
+
+[Source code](https://github.com/Sridhar636146591/AI-Mentor-) · [Live demo](https://success-ai-frontend.onrender.com/)
+
+### 🛡️ MEV-SHIELD
+A real-time system for detecting MEV attacks on Ethereum.
+- Mempool monitoring to spot sandwich attacks and front-running
+- Web dashboard with live updates, plus Telegram and email alerts
+- **Stack:** TypeScript, React, Node.js, Express, Prisma, PostgreSQL, Alchemy
+
+[Source code](https://github.com/Sridhar636146591/MEV-SHIELD)
+
+### ❤️ BioSync Health
+A health tracking web app built for the WEBSPRINT challenge at INNOVATEX 4.0.
+- Tracks sleep, mood, hydration, exercise, steps and nutrition
+- Interactive charts, health score with badges, and friend squads
+- **Stack:** React, TypeScript, Vite, Tailwind CSS, Recharts, Express
+
+[Source code](https://github.com/Sridhar636146591/BioSync-Health-App)
+
+### 📰 Fake News Detection
+A text classifier that labels news as fake or true.
+- TF-IDF feature extraction with Multinomial Naive Bayes
+- **Stack:** Python, Pandas, Scikit-learn
 
 ## 🛠️ Technical Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,nodejs,express,flask,git,github,aws,vercel,vscode&perline=8" alt="Technology icons" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,react,vite,tailwind,html,css,nodejs,express,flask,postgres,sqlite,prisma,git,github,aws,vercel,vscode&perline=7" alt="Technology icons" />
 </p>
 
 | Area | Technologies |
 |---|---|
-| Languages | Python, Java, C, SQL, JavaScript |
+| Languages | Python, Java, C, SQL, JavaScript, TypeScript |
 | AI & Data | Pandas, NumPy, Scikit-learn, Generative AI, Gemini API |
-| Web & Backend | HTML, CSS, React, Node.js, Express, Flask |
+| Frontend | React, Vite, Tailwind CSS, HTML, CSS, Recharts |
+| Backend & Database | Node.js, Express, Flask, Prisma, PostgreSQL, SQLite |
 | Tools & Platforms | Git, GitHub, AWS, Vercel, Render, VS Code |
 
 ## 🏆 Achievements
@@ -50,28 +70,20 @@ Computer Science and Engineering student (Data Science) at Presidency University
 - 🥇 **1st Place — IEEE Tech Week 2026.2 Ideathon**  
   Recognized for *Innovation for a Better Tomorrow*. Awarded ₹5,000 and received a deep-learning course offer.
 
-## 📜 Certifications and Internships
+## 📜 Internships
+
+- AI Data Science Internship, **Xylofy**
+- AI Web Development Internship, **InAmigos Foundation**
+- AI GPU Summer Internship Program 2026, **AI Centre of Excellence, Presidency University**
+
+## 🎖️ Certifications and Programs
 
 - AWS Foundations of Prompt Engineering
 - Deloitte Data Analytics Job Simulation
 - Google Hack2Skill
-- AI Data Science Internship — Xylofy
-- AI Web Development Internship — InAmigos Foundation
-- AI GPU Summer Internship Program 2026 — AI Centre of Excellence, Presidency University
 
-## ⚡ Quick Start
+## 📫 Connect With Me
 
-To explore one of my projects, clone it:
-
-```bash
-git clone https://github.com/Sridhar636146591/AI-Mentor-.git
-cd AI-Mentor-
-```
-
-See the repository for setup instructions.
-
-## 🤝 Contributing
-
-Suggestions and collaboration are welcome. Open an issue or a pull request on any of my repositories.
+Explore my [portfolio](https://myself-qeg3.onrender.com/) or my [GitHub projects](https://github.com/Sridhar636146591?tab=repositories).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer" width="100%" alt="" />
